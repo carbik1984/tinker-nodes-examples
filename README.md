@@ -1,7 +1,7 @@
-# AI Workflow Lab – Examples
+# Tinker Nodes – Examples
 
-Files and commands from the **AI Workflow Lab** YouTube channel
-(https://www.youtube.com/@AIWorkflowLab_tech).
+Files and commands from the **Tinker Nodes** YouTube channel (formerly AI Workflow Lab)
+(https://www.youtube.com/@TinkerNodes).
 
 Build real AI automations, step by step – n8n, AI and RAG.
 
