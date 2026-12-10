@@ -22,6 +22,7 @@ All episodes in order: [n8n Course playlist](https://www.youtube.com/playlist?li
 | # | Video | Files |
 |---|---|---|
 | 1 | pgvector + Ollama Embeddings: Local Semantic Search | [06-rag-pgvector-embeddings](06-rag-pgvector-embeddings/) · [Video](https://youtu.be/sqWWY5mFlP8) |
+| 2 | Chunking Documents by Headings | [07-chunking-documents](07-chunking-documents/) · Video 30 Dec 2026 |
 
 All RAG episodes in order: [RAG from Scratch playlist](https://www.youtube.com/playlist?list=PLNhdO-KZoj54)
 
